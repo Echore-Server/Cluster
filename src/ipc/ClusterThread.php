@@ -177,7 +177,7 @@ class ClusterThread extends Thread {
 		// BULLSHIT WINDOWS?
 
 		@socket_close($this->socket);
-		unset($notifier, $this->info, $this->logger, $this->config, $this->clientInfos, $this->connections, $this->nextPacketId, $this->receivedPackets, $this->sendQueue, $this->socket, $this->sleeper, $this->packetPool);
+		unset($notifier, $this->clientInfos, $this->connections, $this->nextPacketId, $this->receivedPackets, $this->sendQueue);
 
 		if ($this->forceKillEnabled) {
 			// FUCKING PATCH
